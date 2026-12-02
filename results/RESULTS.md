@@ -160,7 +160,7 @@ ground truth (see "Deviations from the paper").
 
 ## Not reproduced
 
-Nothing required by the task is omitted. All four selected experiments
+Nothing to report: all four numerical experiments of Section 9
 (response-function asymptotics, liquidity-only, resilience-response-only,
-and combined surfaces, in both the low-z and high-z regimes) are implemented
-and their results are saved under `results/`.
+and combined surfaces, in both the low-z and high-z regimes) are implemented,
+and their outputs are saved under `results/`.
